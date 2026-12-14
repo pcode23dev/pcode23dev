@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou o Paulo Capemba
 
-🎓 **Estudante de Engenharia Informática (3.º ano)** no [ISPTEC - Instituto Superior Politécnico de Tecnologias e Ciências](https://www.linkedin.com/school/isptec/), apaixonado por **desenvolvimento web**, **design de interfaces** e **redes de computadores**.  
+🎓 **Estudante de Engenharia Informática (5.º ano)** no [ISPTEC - Instituto Superior Politécnico de Tecnologias e Ciências](https://www.linkedin.com/school/isptec/), apaixonado por **desenvolvimento web**, **design de interfaces** e **redes de computadores**.  
 
 🚀 Estou sempre em busca de novos desafios que envolvam **tecnologia, criatividade e impacto social**. Acredito que soluções elegantes e funcionais são construídas com código limpo, boa arquitetura e empatia pelo usuário.
 
